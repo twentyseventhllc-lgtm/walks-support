@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Walks — Support</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --fg: #1a1a1a;
+    --muted: #6b6b6b;
+    --accent: #2d5a3f;
+    --card: #ffffff;
+    --border: #e8e6e0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  header {
+    margin-bottom: 40px;
+  }
+  .brand {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .lede {
+    font-size: 17px;
+    color: var(--muted);
+    margin: 0;
+  }
+  .contact {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 32px 0;
+  }
+  .contact p { margin: 0 0 4px; font-size: 14px; color: var(--muted); }
+  .contact a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .contact a:hover { text-decoration: underline; }
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 40px 0 16px;
+    letter-spacing: -0.01em;
+  }
+  details {
+    border-top: 1px solid var(--border);
+    padding: 14px 0;
+  }
+  details:last-child { border-bottom: 1px solid var(--border); }
+  summary {
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  summary::after {
+    content: "+";
+    font-size: 20px;
+    color: var(--muted);
+    transition: transform 0.15s;
+  }
+  details[open] summary::after { content: "−"; }
+  details p {
+    margin: 12px 0 4px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Walks</div>
+    <h1>Support</h1>
+    <p class="lede">Help with the Walks journaling app — recording walks, subscriptions, privacy, and more.</p>
+  </header>
+
+  <div class="contact">
+    <p>Get in touch</p>
+    <a href="mailto:twentyseventhllc@gmail.com">twentyseventhllc@gmail.com</a>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>How do I start or stop recording a walk?</summary>
+    <p>Open Walks and tap the primary start button on the home screen. Walks uses your location and microphone (optional) while active. Tap stop to save the walk to your journal.</p>
+  </details>
+
+  <details>
+    <summary>My route didn't save correctly. What happened?</summary>
+    <p>Walks records GPS in the background. If you force-quit the app, lose signal for an extended period, or deny Always-On location permission, sections of your route may be missing. Re-enable background location in iOS Settings → Walks → Location → Always.</p>
+  </details>
+
+  <details>
+    <summary>How do I manage or cancel my Walks Premium subscription?</summary>
+    <p>Subscriptions are handled by Apple. On your iPhone, go to Settings → [your name] → Subscriptions → Walks to change, pause, or cancel. You can also open the Walks app and tap Manage Subscription in Settings.</p>
+  </details>
+
+  <details>
+    <summary>I was charged but don't see premium features.</summary>
+    <p>Force-quit and reopen Walks, then pull to refresh on the paywall screen. If it still doesn't unlock, email us at the address above with your Apple receipt — we'll sort it immediately.</p>
+  </details>
+
+  <details>
+    <summary>How do I request a refund?</summary>
+    <p>Refunds for App Store purchases are handled by Apple. Visit <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, sign in, and select the Walks purchase.</p>
+  </details>
+
+  <details>
+    <summary>Where is my walk data stored?</summary>
+    <p>Walk data (route, audio, notes) is stored locally on your device and synced privately to your iCloud account. We don't operate servers that hold your data.</p>
+  </details>
+
+  <details>
+    <summary>Can I export my walks?</summary>
+    <p>Export is on the roadmap. If you need your data today, email us and we'll help.</p>
+  </details>
+
+  <details>
+    <summary>I found a bug or have a feature request.</summary>
+    <p>Please email us with as much detail as you can — device model, iOS version, and what you were doing when it happened. We read every message.</p>
+  </details>
+
+  <footer>
+    <p>&copy; 2026 Twenty-Seventh LLC · <a href="mailto:twentyseventhllc@gmail.com">twentyseventhllc@gmail.com</a></p>
+  </footer>
+</div>
+</body>
+</html>
